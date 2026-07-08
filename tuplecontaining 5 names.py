@@ -1,0 +1,5 @@
+n=("C++","python","HTML","java","C")
+l=list(n)
+print("first name", l[0])
+print("middle name",l[2])
+print("last name",l[4])
